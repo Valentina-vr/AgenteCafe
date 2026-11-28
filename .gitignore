@@ -1,0 +1,6 @@
+.env
+.chroma/
+__pycache__/
+.venv/
+eval/resultados.csv
+.pytest_cache/
