@@ -51,8 +51,8 @@ def responder(mensaje: str, historial: list[dict]) -> dict:
         catalogo = json.loads(config.CATALOGO_PATH.read_text(encoding="utf-8"))
         sistema = SYSTEM_PROMPT + "\n" + lista_catalogo(catalogo)
         pasos = llm.armar_conversacion(historial, mensaje_con_contexto(mensaje, fragmentos))
-        texto = llm.generar(sistema, pasos)
-        return _respuesta(texto, sources=_fuentes(fragmentos))
+        texto, order = llm.generar(sistema, pasos)
+        return _respuesta(texto, sources=_fuentes(fragmentos), order=order)
     except Exception as e:  # responder nunca lanza excepciones al front
         log.error("Falló la respuesta: %s", e)
         return _respuesta(MENSAJE_FALLA, error="llm_unavailable")
