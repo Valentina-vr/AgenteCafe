@@ -1,0 +1,52 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chat (usa .env)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "frontend/app.py", "--server.headless", "false", "--server.showEmailPrompt", "false"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "windows": { "python": "${workspaceFolder}/.venv/Scripts/python.exe" },
+      "osx": { "python": "${workspaceFolder}/.venv/bin/python" },
+      "linux": { "python": "${workspaceFolder}/.venv/bin/python" }
+    },
+    {
+      "name": "Chat modo demo (MOCK, sin clave)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "frontend/app.py", "--server.headless", "false", "--server.showEmailPrompt", "false"],
+      "cwd": "${workspaceFolder}",
+      "env": { "MOCK": "1" },
+      "console": "integratedTerminal",
+      "windows": { "python": "${workspaceFolder}/.venv/Scripts/python.exe" },
+      "osx": { "python": "${workspaceFolder}/.venv/bin/python" },
+      "linux": { "python": "${workspaceFolder}/.venv/bin/python" }
+    },
+    {
+      "name": "Reconstruir índice",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "backend.ingest",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "windows": { "python": "${workspaceFolder}/.venv/Scripts/python.exe" },
+      "osx": { "python": "${workspaceFolder}/.venv/bin/python" },
+      "linux": { "python": "${workspaceFolder}/.venv/bin/python" }
+    },
+    {
+      "name": "Probar clave de Gemini",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/check_gemini.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "windows": { "python": "${workspaceFolder}/.venv/Scripts/python.exe" },
+      "osx": { "python": "${workspaceFolder}/.venv/bin/python" },
+      "linux": { "python": "${workspaceFolder}/.venv/bin/python" }
+    }
+  ]
+}

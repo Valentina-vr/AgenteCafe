@@ -64,6 +64,16 @@ El archivo `.env` está en `.gitignore`: **no subas la clave al repositorio**.
 | Correr las pruebas (sin red) | `pytest` |
 | Correr la evaluación | `python eval/run_eval.py` |
 
+### Desde VS Code
+
+Con la instalación hecha, abre la carpeta del proyecto, ve a **Ejecutar y depurar** (`Ctrl+Shift+D`; en Mac `Cmd+Shift+D`), elige una configuración y presiona `F5`:
+
+- **Chat (usa .env)**: abre el chat en el navegador.
+- **Chat modo demo (MOCK, sin clave)**: igual, con respuestas fijas.
+- **Reconstruir índice** y **Probar clave de Gemini**.
+
+Se detiene con `Shift+F5`. Requiere las extensiones *Python* y *Python Debugger*, y el entorno virtual en `.venv`.
+
 ### Reconstruir el índice
 
 Corre `python -m backend.ingest` la primera vez y **cada vez que cambies** `data/politicas.md`, `data/faq.md` o `data/productos/`. Borra la colección y la crea de nuevo en `.chroma/`. Después reinicia el chat.
