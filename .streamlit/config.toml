@@ -1,11 +1,30 @@
+# Paleta: #517170 verde azulado · #D7AA80 arena · #A62F20 rojo · #270100 café · #0A0C0B casi negro
 [theme]
 base = "light"
-primaryColor = "#6F4E37"
-backgroundColor = "#FBF7F2"
-secondaryBackgroundColor = "#EFE4D6"
-textColor = "#2B1D14"
+primaryColor = "#A62F20"
+backgroundColor = "#FBF6F1"
+secondaryBackgroundColor = "#F3E5D7"
+textColor = "#270100"
+borderColor = "#E8D2BC"
+orangeColor = "#A62F20"
+blueColor = "#517170"
+blueTextColor = "#3C5655"
+blueBackgroundColor = "#51717022"
 font = "sans serif"
+headingFont = "serif"
 baseFontSize = 18
+baseRadius = "large"
+buttonRadius = "full"
+
+[theme.sidebar]
+orangeColor = "#D7AA80"
+orangeTextColor = "#D7AA80"
+orangeBackgroundColor = "#D7AA8026"
+backgroundColor = "#270100"
+secondaryBackgroundColor = "#0A0C0B"
+textColor = "#F6E8DA"
+primaryColor = "#A62F20"
+borderColor = "#517170"
 
 [client]
 toolbarMode = "minimal"

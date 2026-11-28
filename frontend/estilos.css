@@ -1,0 +1,98 @@
+/* Estilos propios del front. Los colores base están en .streamlit/config.toml */
+
+:root {
+  --verde: #517170;
+  --arena: #D7AA80;
+  --rojo: #A62F20;
+  --cafe: #270100;
+  --negro: #0A0C0B;
+  --arena-suave: #F3E5D7;
+  --borde: #E8D2BC;
+}
+
+[data-testid="stMainBlockContainer"] { padding-top: 2.5rem; }
+
+/* Encabezado */
+.st-key-hero {
+  background: linear-gradient(135deg, var(--negro) 0%, var(--cafe) 55%, var(--rojo) 100%);
+  border-radius: 1.25rem;
+  padding: 1.4rem 1.75rem;
+  border-bottom: 5px solid var(--arena);
+  box-shadow: 0 12px 30px rgba(39, 1, 0, 0.2);
+}
+.st-key-hero h1, .st-key-hero p { color: #FBF6F1; }
+.st-key-hero h1 { color: var(--arena); }
+.st-key-hero h1 { font-size: 2rem; padding: 0 0 0.35rem; }
+.st-key-hero p { margin: 0; opacity: 0.9; }
+
+/* Tarjetas de bienvenida */
+.bienvenida {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.5rem;
+}
+.bienvenida div {
+  background: #FFFFFF;
+  border: 1px solid var(--borde);
+  border-top: 4px solid var(--verde);
+  border-radius: 1rem;
+  padding: 1.1rem;
+}
+.bienvenida span { font-size: 1.6rem; }
+.bienvenida strong { display: block; margin: 0.35rem 0 0.2rem; }
+.bienvenida small { color: var(--verde); font-size: 0.85rem; }
+
+/* Burbujas del chat: el cliente a la derecha, el asistente en tarjeta blanca */
+[data-testid="stChatMessage"] { border-radius: 1.1rem; padding: 0.9rem 1.1rem; }
+[class*="st-key-usuario_"] [data-testid="stChatMessage"] {
+  flex-direction: row-reverse;
+  background: #D7AA8055;
+  width: fit-content;
+  max-width: 85%;
+  margin-left: auto;
+}
+[class*="st-key-asistente_"] [data-testid="stChatMessage"] {
+  background: #FFFFFF;
+  border: 1px solid var(--borde);
+  border-left: 4px solid var(--verde);
+  box-shadow: 0 4px 14px rgba(39, 1, 0, 0.06);
+}
+
+/* Cotización tipo recibo */
+.cotizacion { border: 1px solid var(--borde); border-radius: 1rem; overflow: hidden; margin: 0.25rem 0; }
+.cotizacion header {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+  background: var(--cafe); color: var(--arena); padding: 0.7rem 1rem; font-weight: 700;
+}
+.cotizacion table { width: 100%; border-collapse: collapse; margin: 0; }
+.cotizacion th, .cotizacion td {
+  border: none; border-bottom: 1px solid var(--arena-suave); padding: 0.6rem 0.8rem; text-align: right;
+}
+.cotizacion th { font-size: 0.8rem; color: var(--verde); font-weight: 600; }
+.cotizacion th:first-child, .cotizacion td:first-child { text-align: left; }
+.cotizacion .resumen { padding: 0.7rem 1rem 0.9rem; }
+.cotizacion .resumen div { display: flex; justify-content: space-between; padding: 0.15rem 0; }
+.cotizacion .resumen .total {
+  border-top: 2px dashed var(--arena); margin-top: 0.45rem; padding-top: 0.55rem;
+  font-size: 1.6rem; font-weight: 800; color: var(--rojo);
+}
+.cotizacion .gratis { color: var(--verde); font-weight: 700; }
+
+/* Botones de la barra lateral alineados a la izquierda */
+[data-testid="stSidebar"] button { justify-content: flex-start; padding: 0.55rem 1rem; }
+[data-testid="stSidebar"] button > div { justify-content: flex-start; }
+
+/* Logo sobre un medallón crema para que contraste con la barra lateral oscura */
+.st-key-logo {
+  background: #FBF6F1;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: 13rem;
+  margin: 0 auto 0.5rem;
+  padding: 0.5rem;
+  justify-content: center;
+  box-shadow: 0 0 0 4px var(--arena), 0 10px 24px rgba(10, 12, 11, 0.5);
+}
+.st-key-logo [data-testid="stElementToolbar"] { display: none; }
