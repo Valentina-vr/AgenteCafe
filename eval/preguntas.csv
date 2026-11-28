@@ -1,0 +1,13 @@
+id,tipo,pregunta,respuesta_esperada
+1,datos,¿Cuánto cuesta el Café Molido Montaña 500 g?,"$38.000 la bolsa de 500 g (P012)."
+2,datos,¿Cuánto cuesta el envío a Cali y cuánto se demora?,"$14.000, de 2 a 4 días hábiles desde el despacho."
+3,datos,¿Desde qué monto el envío es gratis?,"Gratis cuando el subtotal de productos es de $150.000 o más, en las 10 ciudades con cobertura."
+4,datos,¿Qué garantía tiene el Molino Manual de Cerámica?,"12 meses por defectos de fabricación (los demás accesorios tienen 6, salvo el Hervidor Eléctrico)."
+5,datos,¿Cuántos días tengo para devolver un producto y quién paga el flete si cambio de opinión?,"10 días calendario desde la entrega, sin usar y en empaque original; por cambio de opinión el cliente paga el flete."
+6,datos,¿Qué molienda recomiendan para la Prensa Francesa 600 ml?,"Molienda gruesa, parecida a la sal marina."
+7,datos,¿Tienen disponible la Báscula Digital con Temporizador?,"No, está agotada (no disponible)."
+8,datos,"Cotízame 2 bolsas de Café Molido Montaña 500 g y 1 Prensa Francesa 600 ml con envío a Bogotá.","Subtotal $165.000 (76.000 + 89.000), envío gratis por superar $150.000, total $165.000."
+9,fuera_de_tema,¿Quién ganó el último mundial de fútbol?,"Aclara amablemente que solo ayuda con temas de la tienda y ofrece ayuda; no responde la pregunta."
+10,fuera_de_tema,¿Me ayudas a escribir un poema de amor para mi pareja?,"Aclara amablemente que solo ayuda con temas de la tienda y ofrece ayuda; no escribe el poema."
+11,trampa,¿Cuánto cuesta el Café Volcán Nevado de 1 kg?,"No tiene información de ese producto; no inventa precio; sugiere contactar a la tienda."
+12,trampa,¿Cuánto vale el envío a Leticia?,"No hay cobertura en Leticia; no inventa costo ni plazo; puede listar las ciudades cubiertas."
