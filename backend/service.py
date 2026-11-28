@@ -1,6 +1,7 @@
 """API del backend: una sola función, responder(mensaje, historial) -> dict."""
 import json
 import logging
+import threading
 
 from backend import config
 from backend.mock import responder_mock
@@ -30,6 +31,28 @@ def _fuentes(fragmentos: list[dict]) -> list[dict]:
     return list(fuentes.values())
 
 
+_carga = threading.Lock()
+
+
+def _precargar() -> None:
+    """Carga las librerías pesadas, el modelo de embeddings y el índice (la primera vez tarda bastante)."""
+    with _carga:
+        try:
+            from backend import llm
+            from backend.rag import retrieve
+
+            retrieve("hola")
+            llm.cliente().interactions
+            log.info("Listo para responder.")
+        except Exception as e:  # si falta algo, responder() lo reporta con su propio mensaje
+            log.warning("Precarga incompleta: %s", e)
+
+
+# Se adelanta la carga en segundo plano para que la primera pregunta responda rápido.
+if not config.MOCK:
+    threading.Thread(target=_precargar, daemon=True).start()
+
+
 def responder(mensaje: str, historial: list[dict]) -> dict:
     """historial: [{"role": "user" | "assistant", "content": str}, ...] (turnos previos, sin el mensaje actual)."""
     try:
@@ -38,8 +61,9 @@ def responder(mensaje: str, historial: list[dict]) -> dict:
             return responder_mock(mensaje, historial)
 
         # Se importan aquí para que el modo MOCK no cargue Chroma ni Gemini.
-        from backend import llm
-        from backend.rag import IndiceNoEncontrado, retrieve
+        with _carga:  # espera a que termine la precarga, si sigue en curso
+            from backend import llm
+            from backend.rag import IndiceNoEncontrado, retrieve
 
         try:
             fragmentos = retrieve(mensaje)
