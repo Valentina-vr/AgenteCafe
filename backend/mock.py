@@ -10,7 +10,7 @@ def _normalizar(texto: str) -> str:
 def responder_mock(mensaje: str, historial: list[dict]) -> dict:
     m = _normalizar(mensaje)
 
-    if any(p in m for p in ("cuanto", "cotiz", "total", "bolsas")):
+    if any(p in m for p in ("cotiz", "total", "bolsas")):
         return {
             "answer": "¡Con gusto! 2 bolsas de Café Molido Montaña 500 g con envío a Medellín "
                       "te quedan en $84.000. (Respuesta de prueba, modo MOCK.)",
@@ -25,7 +25,7 @@ def responder_mock(mensaje: str, historial: list[dict]) -> dict:
             "error": None,
         }
 
-    if any(p in m for p in ("devol", "garant", "envio", "politica")):
+    if any(p in m for p in ("devol", "garant", "envio")):
         return {
             "answer": "Puedes devolver productos dentro de los 10 días calendario siguientes a la entrega, "
                       "sin abrir y en su empaque original. (Respuesta de prueba, modo MOCK.)",
@@ -45,7 +45,7 @@ def responder_mock(mensaje: str, historial: list[dict]) -> dict:
             "error": "llm_unavailable",
         }
 
-    if any(p in m for p in ("futbol", "clima", "receta", "politica nacional")):
+    if any(p in m for p in ("futbol", "clima", "poema")):
         return {
             "answer": "Eso no lo manejo, pero con gusto te ayudo con cafés, accesorios, envíos o devoluciones "
                       "de Café Antioqueño. (Respuesta de prueba, modo MOCK.)",

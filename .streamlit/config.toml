@@ -5,6 +5,13 @@ backgroundColor = "#FBF7F2"
 secondaryBackgroundColor = "#EFE4D6"
 textColor = "#2B1D14"
 font = "sans serif"
+baseFontSize = 18
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+address = "localhost"  # solo este computador, no la red del salón
 
 [browser]
 gatherUsageStats = false

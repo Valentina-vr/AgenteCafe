@@ -27,19 +27,20 @@ def pesos(valor: int) -> str:
     return "$" + f"{valor:,}".replace(",", ".")
 
 
+def sin_latex(texto: str) -> str:
+    """Escapa el signo $: sin esto, Streamlit toma el texto entre dos precios como una fórmula."""
+    return texto.replace("\\$", "$").replace("$", "\\$")
+
+
 def mostrar_cotizacion(order: dict) -> None:
     with st.container(border=True):
         st.markdown(f"**🧾 Cotización · envío a {order['city']}**")
-        filas = [
-            {
-                "Producto": it["name"],
-                "Cantidad": it["qty"],
-                "Precio": pesos(it["price_cop"]),
-                "Subtotal": pesos(it["price_cop"] * it["qty"]),
-            }
-            for it in order["items"]
-        ]
-        st.dataframe(filas, hide_index=True, width="stretch")
+        # Tabla en Markdown: usa el mismo tamaño de letra del chat y se lee bien proyectada.
+        filas = ["| Producto | Cantidad | Precio | Subtotal |", "|:--|--:|--:|--:|"]
+        for it in order["items"]:
+            filas.append(f"| {it['name']} | {it['qty']} | {pesos(it['price_cop'])} "
+                         f"| {pesos(it['price_cop'] * it['qty'])} |")
+        st.markdown(sin_latex("\n".join(filas)))
         envio = "Gratis" if order["shipping_cop"] == 0 else pesos(order["shipping_cop"])
         c1, c2, c3 = st.columns(3)
         c1.metric("Subtotal", pesos(order["subtotal_cop"]))
@@ -54,7 +55,7 @@ def mostrar_extras(msg: dict) -> None:
         with st.expander("Fuentes"):
             for s in msg["sources"]:
                 st.markdown(f"**{s['doc']}**")
-                st.caption(s["snippet"])
+                st.markdown(sin_latex(s["snippet"].replace("#", "")))
     if msg.get("error"):
         st.caption("⚠️ " + ERRORES.get(msg["error"], "Hubo un problema técnico; intenta de nuevo."))
 
@@ -83,7 +84,7 @@ st.markdown("Pregúntame por nuestros cafés y accesorios, envíos, garantías y
 
 for msg in st.session_state.messages:
     with st.chat_message(msg["role"]):
-        st.markdown(msg["content"])
+        st.markdown(sin_latex(msg["content"]))
         if msg["role"] == "assistant":
             mostrar_extras(msg)
 
@@ -94,7 +95,7 @@ if mensaje:
     historial = [{"role": m["role"], "content": m["content"]} for m in st.session_state.messages]
     st.session_state.messages.append({"role": "user", "content": mensaje})
     with st.chat_message("user"):
-        st.markdown(mensaje)
+        st.markdown(sin_latex(mensaje))
 
     with st.chat_message("assistant"):
         with st.spinner("Buscando en los documentos de la tienda..."):
@@ -106,6 +107,6 @@ if mensaje:
             "order": resultado.get("order"),
             "error": resultado.get("error"),
         }
-        st.markdown(nuevo["content"])
+        st.markdown(sin_latex(nuevo["content"]))
         mostrar_extras(nuevo)
     st.session_state.messages.append(nuevo)
