@@ -1,0 +1,55 @@
+{
+  "envio_gratis_desde_cop": 150000,
+  "ciudades": [
+    {
+      "ciudad": "Medellín",
+      "costo_cop": 8000,
+      "dias_habiles": "1-2"
+    },
+    {
+      "ciudad": "Rionegro",
+      "costo_cop": 9000,
+      "dias_habiles": "1-2"
+    },
+    {
+      "ciudad": "Pereira",
+      "costo_cop": 10000,
+      "dias_habiles": "2-3"
+    },
+    {
+      "ciudad": "Manizales",
+      "costo_cop": 11000,
+      "dias_habiles": "2-3"
+    },
+    {
+      "ciudad": "Bogotá",
+      "costo_cop": 12000,
+      "dias_habiles": "2-3"
+    },
+    {
+      "ciudad": "Bucaramanga",
+      "costo_cop": 13000,
+      "dias_habiles": "2-4"
+    },
+    {
+      "ciudad": "Cali",
+      "costo_cop": 14000,
+      "dias_habiles": "2-4"
+    },
+    {
+      "ciudad": "Barranquilla",
+      "costo_cop": 15000,
+      "dias_habiles": "3-5"
+    },
+    {
+      "ciudad": "Cartagena",
+      "costo_cop": 16000,
+      "dias_habiles": "3-5"
+    },
+    {
+      "ciudad": "Santa Marta",
+      "costo_cop": 17000,
+      "dias_habiles": "3-5"
+    }
+  ]
+}

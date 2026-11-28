@@ -1,0 +1,226 @@
+[
+  {
+    "id": "P001",
+    "nombre": "Café en Grano Montaña 500 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 500 g",
+    "precio_cop": 42000,
+    "disponible": true
+  },
+  {
+    "id": "P002",
+    "nombre": "Café en Grano Montaña 250 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 250 g",
+    "precio_cop": 23000,
+    "disponible": true
+  },
+  {
+    "id": "P003",
+    "nombre": "Café en Grano Jardín Tostión Media 500 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 500 g",
+    "precio_cop": 46000,
+    "disponible": true
+  },
+  {
+    "id": "P004",
+    "nombre": "Café en Grano Urrao Geisha 250 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 250 g",
+    "precio_cop": 68000,
+    "disponible": true
+  },
+  {
+    "id": "P005",
+    "nombre": "Café en Grano Támesis Honey 340 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 340 g",
+    "precio_cop": 52000,
+    "disponible": true
+  },
+  {
+    "id": "P006",
+    "nombre": "Café en Grano Santa Bárbara Descafeinado 500 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 500 g",
+    "precio_cop": 48000,
+    "disponible": true
+  },
+  {
+    "id": "P007",
+    "nombre": "Café en Grano Fredonia Tostión Oscura 1 kg",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 1 kg",
+    "precio_cop": 79000,
+    "disponible": true
+  },
+  {
+    "id": "P008",
+    "nombre": "Café en Grano Ciudad Bolívar Natural 250 g",
+    "categoria": "cafe_grano",
+    "presentacion": "bolsa 250 g",
+    "precio_cop": 39000,
+    "disponible": false
+  },
+  {
+    "id": "P009",
+    "nombre": "Café Molido Montaña 250 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 250 g",
+    "precio_cop": 21000,
+    "disponible": true
+  },
+  {
+    "id": "P010",
+    "nombre": "Café Molido Jardín Tostión Media 250 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 250 g",
+    "precio_cop": 25000,
+    "disponible": true
+  },
+  {
+    "id": "P011",
+    "nombre": "Café Molido Andes Tostión Oscura 500 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 500 g",
+    "precio_cop": 36000,
+    "disponible": true
+  },
+  {
+    "id": "P012",
+    "nombre": "Café Molido Montaña 500 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 500 g",
+    "precio_cop": 38000,
+    "disponible": true
+  },
+  {
+    "id": "P013",
+    "nombre": "Café Molido Santa Bárbara Descafeinado 250 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 250 g",
+    "precio_cop": 27000,
+    "disponible": true
+  },
+  {
+    "id": "P014",
+    "nombre": "Café Molido Fredonia Espresso 500 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 500 g",
+    "precio_cop": 41000,
+    "disponible": true
+  },
+  {
+    "id": "P015",
+    "nombre": "Café Molido Betania Tostión Clara 340 g",
+    "categoria": "cafe_molido",
+    "presentacion": "bolsa 340 g",
+    "precio_cop": 34000,
+    "disponible": true
+  },
+  {
+    "id": "P016",
+    "nombre": "Prensa Francesa 600 ml",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 89000,
+    "disponible": true
+  },
+  {
+    "id": "P017",
+    "nombre": "Molino Manual de Cerámica",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 135000,
+    "disponible": true
+  },
+  {
+    "id": "P018",
+    "nombre": "Cafetera Chemex 6 tazas",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 210000,
+    "disponible": true
+  },
+  {
+    "id": "P019",
+    "nombre": "Gotero V60 de Cerámica",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 72000,
+    "disponible": true
+  },
+  {
+    "id": "P020",
+    "nombre": "Filtros de Papel V60 x100",
+    "categoria": "accesorios",
+    "presentacion": "paquete x100",
+    "precio_cop": 18000,
+    "disponible": true
+  },
+  {
+    "id": "P021",
+    "nombre": "Greca Italiana 6 tazas",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 95000,
+    "disponible": true
+  },
+  {
+    "id": "P022",
+    "nombre": "Hervidor Eléctrico Cuello de Cisne 1 L",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 165000,
+    "disponible": true
+  },
+  {
+    "id": "P023",
+    "nombre": "Báscula Digital con Temporizador",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 98000,
+    "disponible": false
+  },
+  {
+    "id": "P024",
+    "nombre": "Taza de Cerámica Pintada a Mano",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 32000,
+    "disponible": true
+  },
+  {
+    "id": "P025",
+    "nombre": "Termo de Acero 500 ml",
+    "categoria": "accesorios",
+    "presentacion": "unidad",
+    "precio_cop": 69000,
+    "disponible": true
+  },
+  {
+    "id": "P026",
+    "nombre": "Kit Iniciación Prensa Francesa",
+    "categoria": "kits",
+    "presentacion": "caja: Prensa Francesa 600 ml + Café Molido Montaña 250 g en molienda gruesa",
+    "precio_cop": 105000,
+    "disponible": true
+  },
+  {
+    "id": "P027",
+    "nombre": "Kit Barista V60",
+    "categoria": "kits",
+    "presentacion": "caja: Gotero V60 de Cerámica + Filtros de Papel V60 x100 + Café en Grano Montaña 250 g",
+    "precio_cop": 108000,
+    "disponible": true
+  },
+  {
+    "id": "P028",
+    "nombre": "Kit Regalo Montaña",
+    "categoria": "kits",
+    "presentacion": "caja: Café en Grano Montaña 250 g + Café Molido Montaña 250 g + Taza de Cerámica Pintada a Mano",
+    "precio_cop": 72000,
+    "disponible": true
+  }
+]
